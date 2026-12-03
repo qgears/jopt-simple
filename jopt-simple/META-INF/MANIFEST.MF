@@ -1,17 +1,16 @@
 Manifest-Version: 1.0
-Bnd-LastModified: 1792502735788
-Build-Jdk: 21.0.12
-Built-By: agostoni
+Bnd-LastModified: 1796309553361
+Build-Jdk: 21.0.9
+Built-By: deveushu
 Bundle-Description: The joptsimple bundle.
 Bundle-ManifestVersion: 2
 Bundle-Name: joptsimple
 Bundle-SymbolicName: joptsimple
-Bundle-Version: 2.0.1.SNAPSHOT
+Bundle-Version: 2.0.1
 Created-By: Apache Maven Bundle Plugin
-Export-Package: joptsimple;version="2.0.1.SNAPSHOT",joptsimple.annot;use
- s:=joptsimple;version="2.0.1.SNAPSHOT",joptsimple.internal;uses:=joptsi
- mple;version="2.0.1.SNAPSHOT",joptsimple.tool;uses:="joptsimple.annot";
- version="2.0.1.SNAPSHOT",joptsimple.util;uses:=joptsimple;version="2.0.
- 1.SNAPSHOT"
+Export-Package: joptsimple;version="2.0.1",joptsimple.annot;uses:=joptsi
+ mple;version="2.0.1",joptsimple.internal;uses:=joptsimple;version="2.0.
+ 1",joptsimple.tool;uses:="joptsimple.annot";version="2.0.1",joptsimple.
+ util;uses:=joptsimple;version="2.0.1"
 Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=11))"
 Tool: Bnd-2.3.0.201405100607
